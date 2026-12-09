@@ -955,6 +955,36 @@ body.no-scroll {
     box-shadow: 0 0 8px rgba(0,0,0,0.4), 0 0 6px var(--border-header-bottom);
 }
 
+/* Scrollable body: long titles on a page scroll inside the box */
+.posts-box-body--scroll {
+    max-height: 340px;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--link-color) rgba(0,0,0,0.3);
+}
+.posts-box-body--scroll::-webkit-scrollbar { width: 8px; }
+.posts-box-body--scroll::-webkit-scrollbar-thumb {
+    background: var(--link-color);
+    border-radius: 10px;
+}
+.posts-box-body--scroll::-webkit-scrollbar-track { background: rgba(0,0,0,0.3); }
+
+/* Narrow sidebar variant */
+.posts-terminal-box--side {
+    margin: 0 0 2rem 0;
+}
+.posts-terminal-box--side .posts-box-header {
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 10px 14px;
+}
+.posts-terminal-box--side .posts-box-body {
+    padding: 15px 14px 5px 14px;
+}
+.posts-terminal-box--side .posts-pagination {
+    padding: 12px 14px 15px 14px;
+}
+
 /* ----------------------------------------------------------*/
 /* Copy-to-clipboard button on code blocks */
 /* ----------------------------------------------------------*/

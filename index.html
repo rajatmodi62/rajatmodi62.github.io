@@ -175,10 +175,6 @@ layout: default
 
     <div class="main-column" style="padding: 0 45px; min-height: 100vh; background-color: var(--bg-body);">
       
-      
-      <div style="color: #ffe6b8; background-color: transparent; border: 1px solid #ffe6b8; padding: 15px; border-radius: 5px; font-weight: bold; text-align: center; margin: 20px 0;">
-    I am currently on the job market and actively searching for new opportunities! If i may be of help, please reach out at rajatmodi62@gmail.com. Many thanks for visiting this corner of the internet.
-</div>
 
       <div class="image-container" style="text-align: center; margin-bottom: 2.5rem; padding-top: 30px;">
             <img src="{{ site.baseurl }}/assets/img/everest.jpg" 
@@ -562,7 +558,7 @@ document.addEventListener('keydown', function(event) {
         
 
         <!-- ===================== PAGINATED POSTS BOX ===================== -->
-        <div class="posts-terminal-box" id="postsBox">
+        <div class="posts-terminal-box" id="postsBox" data-per-page="10">
             <div class="posts-box-header">
                 <span class="posts-header-left">
                     <span class="posts-terminal-dots">
@@ -709,82 +705,108 @@ document.addEventListener('keydown', function(event) {
 
     <div class="sidebar-right" style="text-align: left; padding-top: 30px; padding-left: 25px; font-family: 'Courier New', Courier, monospace; font-size: 0.9rem; line-height: 1.5; color: var(--text-muted); border-left: 2px solid var(--border-header-bottom); ">
 
-        <h2 style="color: var(--link-color); font-size: 1.2rem; text-transform: uppercase; margin-bottom: 20px; font-weight: 800; border-bottom: 2px solid var(--link-color); display: inline-block;">
-            Philosophy Of Mind
-        </h2>
+        <!-- ================ PHILOSOPHY OF MIND BOX (paginated) ================ -->
+        <div class="posts-terminal-box posts-terminal-box--side" data-per-page="5">
+            <div class="posts-box-header">
+                <span class="posts-header-left">
+                    <span class="posts-terminal-dots">
+                        <span class="pdot pdot-red"></span>
+                        <span class="pdot pdot-yellow"></span>
+                        <span class="pdot pdot-green"></span>
+                    </span>
+                    <span>Philosophy Of Mind<span class="posts-cursor">_</span></span>
+                </span>
+                <span class="posts-count"></span>
+            </div>
 
-        <div class="talks-list" style="font-weight: 600;">
+            <div class="posts-box-body posts-box-body--scroll">
+                <ul class="posts" style="list-style: none; padding: 0; margin: 0; text-align: left;">
 
-            {% for post in site.posts %}{% if post.slug == "wheel" %}
-              <p style="margin: 0; margin-bottom: 1.2rem;">
+            {% comment %} Unpublished: only in site.posts under `jekyll serve --unpublished`. {% endcomment %}
+            {% for post in site.posts %}{% if post.slug == "yale_medicine" %}
+              <li style="margin-bottom: 1.2rem; border-left: 3px solid var(--border-header-bottom); padding-left: 15px;">
                   <a href="{{ post.url | prepend: site.baseurl }}"
-                  class="portal-trigger" 
-                    style="color: var(--text-main); text-decoration: none; border-left: 3px solid var(--border-header-bottom); padding-left: 15px; font-weight: 600; font-size: 1rem; font-family: 'Courier New', Courier, monospace; display: block;">
+                  class="post-link portal-trigger"
+                    style="color: var(--text-main); text-decoration: none; font-weight: 600; font-size: 1rem; font-family: 'Courier New', Courier, monospace;">
                       {{ post.title }}
                   </a>
-              </p>
+              </li>
+          {% endif %}{% endfor %}
+
+            {% for post in site.posts %}{% if post.slug == "wheel" %}
+              <li style="margin-bottom: 1.2rem; border-left: 3px solid var(--border-header-bottom); padding-left: 15px;">
+                  <a href="{{ post.url | prepend: site.baseurl }}"
+                  class="post-link portal-trigger" 
+                    style="color: var(--text-main); text-decoration: none; font-weight: 600; font-size: 1rem; font-family: 'Courier New', Courier, monospace;">
+                      {{ post.title }}
+                  </a>
+              </li>
           {% endif %}{% endfor %}
 
           {% for post in site.posts %}{% if post.slug == "reflection_mortal_machine copy" %}
-              <p style="margin: 0; margin-bottom: 1.2rem;">
+              <li style="margin-bottom: 1.2rem; border-left: 3px solid var(--border-header-bottom); padding-left: 15px;">
                   <a href="{{ post.url | prepend: site.baseurl }}"
-                  class="portal-trigger" 
-                    style="color: var(--text-main); text-decoration: none; border-left: 3px solid var(--border-header-bottom); padding-left: 15px; font-weight: 600; font-size: 1rem; font-family: 'Courier New', Courier, monospace; display: block;">
+                  class="post-link portal-trigger" 
+                    style="color: var(--text-main); text-decoration: none; font-weight: 600; font-size: 1rem; font-family: 'Courier New', Courier, monospace;">
                       {{ post.title }}
                   </a>
-              </p>
+              </li>
           {% endif %}{% endfor %}
 
           {% for post in site.posts %}{% if post.slug == "soul" %}
-              <p style="margin: 0; margin-bottom: 1.2rem;">
+              <li style="margin-bottom: 1.2rem; border-left: 3px solid var(--border-header-bottom); padding-left: 15px;">
                   <a href="{{ post.url | prepend: site.baseurl }}" 
-                  class="portal-trigger"
-                    style="color: var(--text-main); text-decoration: none; border-left: 3px solid var(--border-header-bottom); padding-left: 15px; font-weight: 600; font-size: 1rem; font-family: 'Courier New', Courier, monospace; display: block;">
+                  class="post-link portal-trigger"
+                    style="color: var(--text-main); text-decoration: none; font-weight: 600; font-size: 1rem; font-family: 'Courier New', Courier, monospace;">
                       {{ post.title }}
                   </a>
-              </p>
+              </li>
           {% endif %}{% endfor %}
 
           {% for post in site.posts %}{% if post.slug == "emotions-in-machine" %}
-              <p style="margin: 0; margin-bottom: 1.2rem;">
+              <li style="margin-bottom: 1.2rem; border-left: 3px solid var(--border-header-bottom); padding-left: 15px;">
                   <a href="{{ post.url | prepend: site.baseurl }}" 
-                  class="portal-trigger"
-                    style="color: var(--text-main); text-decoration: none; border-left: 3px solid var(--border-header-bottom); padding-left: 15px; font-weight: 600; font-size: 1rem; font-family: 'Courier New', Courier, monospace; display: block;">
+                  class="post-link portal-trigger"
+                    style="color: var(--text-main); text-decoration: none; font-weight: 600; font-size: 1rem; font-family: 'Courier New', Courier, monospace;">
                       {{ post.title }}
                   </a>
-              </p>
+              </li>
           {% endif %}{% endfor %}
 
           {% for post in site.posts %}{% if post.slug == "destruction-machine" %}
-              <p style="margin: 0; margin-bottom: 1.2rem;">
+              <li style="margin-bottom: 1.2rem; border-left: 3px solid var(--border-header-bottom); padding-left: 15px;">
                   <a href="{{ post.url | prepend: site.baseurl }}" 
-                  class="portal-trigger"
-                    style="color: var(--text-main); text-decoration: none; border-left: 3px solid var(--border-header-bottom); padding-left: 15px; font-weight: 600; font-size: 1rem; font-family: 'Courier New', Courier, monospace; display: block;">
+                  class="post-link portal-trigger"
+                    style="color: var(--text-main); text-decoration: none; font-weight: 600; font-size: 1rem; font-family: 'Courier New', Courier, monospace;">
                       {{ post.title }}
                   </a>
-              </p>
+              </li>
           {% endif %}{% endfor %}
 
           {% for post in site.posts %}{% if post.slug == "geoffed" %}
-              <p style="margin: 0; margin-bottom: 1.2rem;">
+              <li style="margin-bottom: 1.2rem; border-left: 3px solid var(--border-header-bottom); padding-left: 15px;">
                   <a href="{{ post.url | prepend: site.baseurl }}" 
-                  class="portal-trigger"
-                    style="color: var(--text-main); text-decoration: none; border-left: 3px solid var(--border-header-bottom); padding-left: 15px; font-weight: 600; font-size: 1rem; font-family: 'Courier New', Courier, monospace; display: block;">
+                  class="post-link portal-trigger"
+                    style="color: var(--text-main); text-decoration: none; font-weight: 600; font-size: 1rem; font-family: 'Courier New', Courier, monospace;">
                       {{ post.title }}
                   </a>
-              </p>
+              </li>
           {% endif %}{% endfor %}
 
 
           {% for post in site.posts %}{% if post.slug == "kajal-advice" %}
-              <p style="margin: 0; margin-bottom: 1.2rem;">
+              <li style="margin-bottom: 1.2rem; border-left: 3px solid var(--border-header-bottom); padding-left: 15px;">
                   <a href="{{ post.url | prepend: site.baseurl }}" 
-                  class="portal-trigger"
-                    style="color: var(--text-main); text-decoration: none; border-left: 3px solid var(--border-header-bottom); padding-left: 15px; font-weight: 600; font-size: 1rem; font-family: 'Courier New', Courier, monospace; display: block;">
+                  class="post-link portal-trigger"
+                    style="color: var(--text-main); text-decoration: none; font-weight: 600; font-size: 1rem; font-family: 'Courier New', Courier, monospace;">
                       {{ post.title }}
                   </a>
-              </p>
+              </li>
           {% endif %}{% endfor %}
+                </ul>
+            </div>
+
+            <div class="posts-pagination"></div>
         </div>
      
         
@@ -1302,15 +1324,16 @@ document.addEventListener('keydown', function(event) {
     }
 });
 
-// ---------------- POSTS PAGINATION (10 per page) ----------------
+// ---------------- POSTS PAGINATION (any .posts-terminal-box[data-per-page]) ----------------
 
-(function() {
-    const POSTS_PER_PAGE = 10;
-    const list = document.getElementById('postsList');
+document.querySelectorAll('.posts-terminal-box[data-per-page]').forEach(function(box) {
+    const perPage = parseInt(box.dataset.perPage, 10);
+    const list = box.querySelector('.posts');
     if (!list) return;
 
-    const pagination = document.getElementById('postsPagination');
-    const countEl = document.getElementById('postsCount');
+    const body = box.querySelector('.posts-box-body');
+    const pagination = box.querySelector('.posts-pagination');
+    const countEl = box.querySelector('.posts-count');
 
     // Only the actual <li> post entries — anything else in there is left alone
     const items = Array.prototype.slice.call(list.children).filter(function(el) {
@@ -1318,7 +1341,7 @@ document.addEventListener('keydown', function(event) {
     });
 
     const totalPosts = items.length;
-    const totalPages = Math.max(1, Math.ceil(totalPosts / POSTS_PER_PAGE));
+    const totalPages = Math.max(1, Math.ceil(totalPosts / perPage));
 
     // Tag each entry with its true position for the numbered terminal-log look
     items.forEach(function(li, i) {
@@ -1327,18 +1350,18 @@ document.addEventListener('keydown', function(event) {
 
     function showPage(page) {
         items.forEach(function(li, i) {
-            const itemPage = Math.floor(i / POSTS_PER_PAGE) + 1;
+            const itemPage = Math.floor(i / perPage) + 1;
             li.style.display = (itemPage === page) ? '' : 'none';
         });
 
-        const buttons = pagination.querySelectorAll('.posts-page-btn');
-        buttons.forEach(function(btn) {
+        pagination.querySelectorAll('.posts-page-btn').forEach(function(btn) {
             btn.classList.toggle('active-page', parseInt(btn.dataset.page, 10) === page);
         });
 
         if (countEl) {
             countEl.textContent = '[ ' + totalPosts + ' total | page ' + page + ' / ' + totalPages + ' ]';
         }
+        if (body) body.scrollTop = 0;
     }
 
     if (totalPages > 1 && pagination) {
@@ -1350,12 +1373,14 @@ document.addEventListener('keydown', function(event) {
             btn.dataset.page = p;
             btn.addEventListener('click', function() {
                 showPage(p);
-                document.getElementById('postsBox').scrollIntoView({ behavior: 'smooth', block: 'start' });
+                box.scrollIntoView({ behavior: 'smooth', block: 'start' });
             });
             pagination.appendChild(btn);
         }
+    } else if (pagination) {
+        pagination.style.display = 'none';
     }
 
     showPage(1);
-})();
+});
 </script>
