@@ -18,7 +18,7 @@ published: false
 
 > The white coat is not a symbol of status, of privilege, or accomplishment. It is a symbol of humility, of service, and of learning. — Yale School of Medicine
 
-December's cold has once again started to creep into my bones. Florida may be the Sunshine State, but it gets cold even where the sun shines brightest. My labmates have gone home to their families, while I linger in the lab, an immigrant whose visa has expired. Six years have passed in a blur. Somewhere it is snowing for Christmas; here, the gray in my hair is more noticeable than it was last year. Just as I was starting to feel somewhat confident, it is time to wrap up my PhD. The universe, it seems, has arranged for me to continue as a postdoc at the Yale School of Medicine.
+It is the end of the year of our Lord 2026. December's cold has once again started to creep into my bones. Florida may be the Sunshine State, but it gets cold even where the sun shines brightest. My labmates have gone home to their families, while I linger in the lab, an immigrant whose visa has expired. Six years have passed in a blur. Somewhere it is snowing for Christmas; here, the gray in my hair is more noticeable than it was last year. Just as I was starting to feel somewhat confident, it is time to wrap up my PhD. The universe, it seems, has arranged for me to continue as a postdoc at the Yale School of Medicine.
 
 Yale casts a certain halo. People associate the Ivies with prestige, excellence and the occasional secret society. The common wisdom is that the brand opens doors and raises one's lifetime earning potential (albeit on a slow compounding curve). But that is not why I am going.
 
