@@ -16,30 +16,31 @@ published: false
     >
 </div>
 
-> The white coat is not a symbol of status, of privilege, or accomplishment. It is a symbol of humility, of service, and of learning.
+> The white coat is not a symbol of status, of privilege, or accomplishment. It is a symbol of humility, of service, and of learning. — Yale School of Medicine
 
-It is one of those times in which cold of December has again started to creep into my bones. Florida is called the sunshine state, but it can get cold even in places where sun shines the brightest. My labmates have gone to their homes to be with their families, while I am forced to linger in my lab being an immigrant whose visa has expired.  These six years have passed in a blur. For some, it snows outside during Christmas. The gray in my hair is more noticeable than last year. Just when I started to feel somewhat confident, the time to wrap the affairs of my  PhD has arrived. The universe appears to have arranged it for me to continue my studies as a postdoc at the Yale School of Medicine. 
+December's cold has once again started to creep into my bones. Florida may be the Sunshine State, but it gets cold even where the sun shines brightest. My labmates have gone home to their families, while I linger in the lab, an immigrant whose visa has expired. Six years have passed in a blur. Somewhere it is snowing for Christmas; here, the gray in my hair is more noticeable than it was last year. Just as I was starting to feel somewhat confident, it is time to wrap up my PhD. The universe, it seems, has arranged for me to continue as a postdoc at the Yale School of Medicine.
 
-On the surface, Yale tends to create a certain halo effect upon people: they associate ivies with a certain level of prestige, excellence and the secret societies. A superficial outlook is that the brand offers more opportunities in future and a significant earning potential in one's lifespan (albeit with delayed compounding curve).  But, that is not the reason for me. 
+Yale casts a certain halo. People associate the Ivies with prestige, excellence and the occasional secret society. The common wisdom is that the brand opens doors and raises one's lifetime earning potential (albeit on a slow compounding curve). But that is not why I am going.
 
-I am just trying to convince (or delude) myself about why the transition from computer vision to medicine might be a good idea. You see, I don't know much about medicine. I only know a little bit of neural nets. I only studied how our brains might work, but ignored the rest of the body. Is intelligence just a property of a bunch of neurons that reside in the head? Is the rest of the body just chemicals, hormones and a slave to what the brain tells it to do? I don't know, but can merely examine my own motivations for the move.
-
-
-For me, the motivation is simple: My mom passed from cancer (started at breast, and went to brain). Due to being an international student under F1 visa in the United States, I was not able to visit her at the time of her death. I also realized the impact the disease had on my (nuclear) family, which reduced to my dad and me. Now, my dad is a retired man, and lives alone in India, while I stay in the US. The goal is not sympathy, but to understand the facts of the life in an objective manner, and not let emotions cloud the quest for the scientific truth. 
+If I am honest, I am trying to convince (or delude) myself that moving from computer vision to medicine is a good idea. I don't know much about medicine. I know a little about neural nets. I spent years studying how the brain might work and ignored the rest of the body. Is intelligence just a property of the neurons sitting in our heads? Is the rest of the body just chemicals and hormones, a slave to whatever the brain commands? I don't know. All I can do is examine my own reasons for the move.
 
 
-What I faced is not unique. There are many who have lost their loved ones to some disease or another. It is also true that whoever has come into this world has to go away one day. What however matters is how one passes on. Is it a quick painless passing in sleep? Or is it a long losing battle with a deadly disease? Is it at home or is it being alone in a coma and stuck on a ventilator? Unfortunately, life is not fair, and the latter is more common than the former. The goal of medicine is to merely reduce the suffering. But there are cases where even medicine fails. For example, in case of my mom, the disease was so aggressive that once the cancer spread beyond a point, there was no reversal possible. If the hardware is broken, the software (consciousness) can no longer exist. The only thing left at that point is to enter what one calls `palliative care`. 
-
-The problem is even worse for those who are alone:  who never married or fathered any children. Who provides them care if there is no family around? Who takes care of the emotional needs? For a lot of countries like Japan where most of the population is aging, will a humanoid robot be able to substitute for human care? I don't know. But I do know that the world is changing, albeit sometimes too fast to adapt. Those who fail to adapt are doomed to wither away and be forgotten.  Surely not?
-
-Next we must consider the matter of biology. There are those who practice 'wet biology' and those who practice 'the modelling part of it'. While I might end up working on the latter, being able to do wet biology also seems lucrative. This creates an interesting problem: Do cellular machines follow same celestial mechanics that govern the motion of the planetary bodies? What is the other intricate molecular machinery nature has devised of her own free will?
-
-Now, getting a white coat, or being called a doctor might require one to do a MD (and so on). But, the basic principle is still same: be kind and compassionate to others, and thank god for whatever you have. The spirit of service must be there. A life which is just for 'serving yourself' is perhaps not a life worth living. And being able to serve does not even mean that you end up in a big place. You could always serve at a food or dog shelter. 
-
-There is a lot of cruelty in this world, and a lot of 'show-off'. That is what news, and social media is all about. But, remember that there is still kindness if you look for it, and simplicity that makes the life worth living. And if there is not, perhaps you can create it yourself. It is going to be hard, but perhaps it is worth trying. 
+My reason is simple. My mom died of cancer; it began in her breast and spread to her brain. As an international student on an F1 visa, I could not go home to see her before she died. I also watched what the disease did to our small family, which shrank to just my dad and me. Today he is retired and lives alone in India, while I am here in the US. I am not writing this for sympathy. I want to look at the facts of life objectively, without letting emotion cloud the search for scientific truth.
 
 
-The takeaway for myself is that power, prestige, money, and affiliation while important are how other people measure you. You cannot change that for that is external. The internal spirit of service is what must remain. Only then you can wake up in the morning, and say to yourself: 'I am satisfied with my life'. And this spirit does not know any boundaries of nationality, religion or gender. It is a universal principle that transcends everything, and is the only thing that makes life worth living. No matter where you may end up, I pray, you keep the spirit of service alive in your heart. And if you feel weakness in your soul, perhaps you can seek solace in prayer. You don't need to be religious to pray.
+What I went through is not unique. Countless people have lost loved ones to one disease or another, and everyone who comes into this world must leave it one day. What matters is how we leave. Is it a quick, painless passing in sleep, or a long, losing battle with a deadly disease? At home, or alone in a coma on a ventilator? Life is not fair, and the latter is more common than the former. Medicine can only reduce suffering, and sometimes even that fails. My mom's cancer was so aggressive that once it spread past a certain point, there was no turning back. When the hardware breaks, the software (consciousness) cannot survive. All that is left then is what we call `palliative care`.
+
+It is even harder for those who are alone, who never married or fathered children. Who cares for them when there is no family around? Who tends to their emotional needs? In aging societies like Japan, could a humanoid robot ever substitute for human care? I don't know. But I do know the world is changing, sometimes faster than we can adapt, and those who fail to adapt are doomed to wither away and be forgotten. Surely not?
+
+Then there is biology itself. Some people do 'wet' biology at the bench; others model it. I will probably end up on the modelling side, but wet-lab work appeals to me too. It raises questions I find fascinating: do the machines inside our cells follow the same celestial mechanics that move the planets? What other intricate molecular machinery has nature devised of her own free will?
+
+Earning a white coat, or the title of doctor, may take an MD and much more. But the underlying principle is the same: be kind and compassionate to others, and thank God for whatever you have. The spirit of service has to be there. A life spent only in service of yourself is perhaps not a life worth living. And service does not need a big stage; you can always volunteer at a food bank or a dog shelter.
+
+There is a lot of cruelty in this world, and a lot of showing off; that is what the news and social media thrive on. But kindness is still there if you look for it, along with the simple things that make life worth living. And if you cannot find them, perhaps you can create them yourself. It will be hard, but it may be worth trying.
+
+
+So here is my takeaway. Power, prestige, money and affiliation matter, but they are how other people measure you. They are external, and you cannot change them. What must stay is the spirit of service within. Only then can you wake up in the morning and tell yourself, 'I am satisfied with my life.' That spirit knows no boundaries of nationality, religion or gender. It is a universal principle, and perhaps the only thing that truly makes life worth living. Wherever you end up, I pray you keep it alive in your heart. And when your soul feels weak, perhaps you can find solace in prayer. You don't need to be religious to pray.
+
 
 <div style="text-align: center; margin-bottom: 20px;">
     <img 
@@ -49,3 +50,9 @@ The takeaway for myself is that power, prestige, money, and affiliation while im
         alt="Candle by a window under a full moon"
     >
 </div>
+
+There is one more thing I try to remember: always remain a student. If you know more than others, teach, because teaching sharpens your own understanding. If you know less, read what others have written so you can understand their perspectives. A rule of thumb I have found useful: read the paper instead of watching the video. A paper lets you absorb the material at your own pace, and people tend to cut corners when making videos. The moment ego enters the picture, learning suffers, and the only defence is to remind yourself of this again and again.
+
+
+There is a fear that plagues the hearts of men: if I teach everything I know, what will be left for me? The answer is that science still holds countless discoveries waiting to be made, and the more you teach, the more you realize how much you don't know.
+
