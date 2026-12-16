@@ -235,36 +235,18 @@ document.addEventListener('DOMContentLoaded', function() {
 </script>
 
 <script>
+    // Clock shows New Haven (US Eastern) time for every visitor.
+    const newHavenClock = new Intl.DateTimeFormat('en-US', {
+        timeZone: 'America/New_York',
+        year: 'numeric', month: 'short', day: 'numeric',
+        hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false
+    });
     function updateClock() {
-        const now = new Date();
-        const month = String(now.getMonth() + 1).padStart(2, '0');
-        const day = String(now.getDate()).padStart(2, '0');
-        const year = now.getFullYear();
-        const time = now.toTimeString().split(' ')[0]; 
         const clockEl = document.getElementById('live-clock');
-        if(clockEl) clockEl.innerHTML = `${month}-${day}-${year} ${time}`;
+        if (clockEl) clockEl.textContent = newHavenClock.format(new Date());
     }
     setInterval(updateClock, 1000);
     updateClock();
-
-    async function getGeolocation() {
-        try {
-            const response = await fetch('http://ip-api.com/json/');
-            const data = await response.json();
-            const locEl = document.getElementById('user-location');
-            if (locEl) {
-                if (data.status === "success") {
-                    locEl.innerHTML = `${data.city.toUpperCase()}, ${data.countryCode.toUpperCase()}`;
-                } else {
-                    locEl.innerHTML = "UNKNOWN_NODE";
-                }
-            }
-        } catch (error) {
-            const locEl = document.getElementById('user-location');
-            if(locEl) locEl.innerHTML = "IDEA_INCUBATOR_OFFLINE";
-        }
-    }
-    getGeolocation();
 </script>
 
 <script>
