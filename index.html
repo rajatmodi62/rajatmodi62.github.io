@@ -922,7 +922,7 @@ document.addEventListener('keydown', function(event) {
         <path d="M3 21h18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
         <circle cx="13" cy="12.5" r="1.2" fill="currentColor"/>
       </svg>
-      <span class="lab-door-text">Lab Website</span>
+      <span class="lab-door-text">Lab Website<span class="lab-door-sub">(Mothership)</span></span>
     </span>
   </a>
 </div>
@@ -997,6 +997,8 @@ document.addEventListener('keydown', function(event) {
 }
 
 .lab-door-icon { color: var(--link-color); flex-shrink: 0; }
+.lab-door-text { display: flex; flex-direction: column; align-items: flex-start; line-height: 1.3; }
+.lab-door-sub { font-size: 0.7em; letter-spacing: 1.5px; color: var(--text-muted); }
 
 .lab-door-sign:hover { animation: labDoorSwing 0.9s ease-in-out; }
 .lab-door-sign:hover .lab-door-plate { border-color: var(--link-color); }
