@@ -1,13 +1,12 @@
 ---
 layout: post
 comments: true
-title:  " On Unresolved problems of Part Whole Hierarchies"
+title:  " Unresolved problems in Part Whole Hierarchies"
 description: ""
 date:   2026-03-01 07:00:00
 published: true
 ---
 
-`O Lord!! Why did you introduce this problem to me? It remains forever out of my grasp, no matter how much i think`
 
 <!-- ruby -S bundle exec jekyll serve --unpublished -->
 
