@@ -55,7 +55,12 @@ layout: default
       max-width: 1200px;
       padding-bottom: 80px; 
   }
-  .post { flex: 1; padding: 0 40px; }
+  .post { flex: 1; min-width: 0; padding: 0 40px; }
+  .post-content pre, .post-content table, .post-content .highlight, .post-content .katex-display {
+      max-width: 100%;
+      overflow-x: auto;
+  }
+  .post-content table { display: block; }
   
   .post-container .sidebar-left, .post-container .sidebar-right {
       background-image: url("{{ site.baseurl }}/assets/img/godzilla/vitruvian.png") !important;
