@@ -17,10 +17,10 @@ layout: default
     transition: background-color 0.3s ease;
 ">
 
-    <div class="sidebar-left" style="text-align: left; padding-top: 30px; padding-left: 25px; font-family: 'Courier New', Courier, monospace; font-size: 0.9rem; line-height: 1.5; color: var(--text-muted); border-right: 2px solid var(--border-header-bottom);">
+    <div class="sidebar-left" style="text-align: left; padding-top: 30px; padding-left: 25px; padding-right: 25px; box-sizing: border-box; min-width: 0; font-family: 'Courier New', Courier, monospace; font-size: 0.9rem; line-height: 1.5; color: var(--text-muted); border-right: 2px solid var(--border-header-bottom);">
         
         <!-- ================ TALKS BOX ================ -->
-        <div class="posts-terminal-box posts-terminal-box--side posts-terminal-box--videos" data-per-page="5">
+        <div class="posts-terminal-box posts-terminal-box--side posts-terminal-box--videos" data-per-page="10">
             <div class="posts-box-header">
                 <span class="posts-header-left">
                     <span class="posts-terminal-dots">
@@ -35,6 +35,20 @@ layout: default
 
             <div class="posts-box-body">
                 <ul class="posts" style="list-style: none; padding: 0; margin: 0; text-align: left;">
+                    <li class="video-item">
+                        <a href="#" class="video-trigger post-link" data-video-id="PtbswzrfOsY">Thesis Proposal</a>
+                        <div class="preview-box">
+                            <div class="cover-ui"><button class="play-btn">Play Video 😚</button></div>
+                            <iframe class="video-frame" width="480" height="270" src="" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+                        </div>
+                    </li>
+                    <li class="video-item">
+                        <a href="#" class="video-trigger post-link" data-video-id="Ab90OVre8ok">Mortal Machines</a>
+                        <div class="preview-box">
+                            <div class="cover-ui"><button class="play-btn">Play Video 😚</button></div>
+                            <iframe class="video-frame" width="480" height="270" src="" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+                        </div>
+                    </li>
                     <li class="video-item">
                         <a href="#" class="video-trigger post-link" data-video-id="6qpTrLBmeqM">ComputerVision Talks: Asynchronous Perception Machine</a>
                         <div class="preview-box">
@@ -133,18 +147,7 @@ layout: default
             <div class="posts-pagination"></div>
         </div>
 
-        <!-- # start of small talks links... -->
-          <hr style="width: 23vw; height: 2px; background-color: var(--border-header-bottom); border: none; margin: 1rem 0; opacity: 0.4;">
-        <h2 style="color: var(--link-color); font-size: 1.2rem; text-transform: uppercase; margin-bottom: 20px; font-weight: 800; border-bottom: 2px solid var(--link-color); display: inline-block;">
-                Stuff that doesn't fit anywhere else
-        </h2>
         
-        <div class="godzilla-directory" style="display: flex; flex-wrap: wrap; gap: 10px 10px; font-family: 'Courier New', Courier, monospace; align-items: center;">
-
-        <a href="https://www.youtube.com/watch?v=PtbswzrfOsY" class="sys-link">Thesis Proposal</a>
-    <span class="sep">|</span>
-        <a href="https://www.youtube.com/watch?v=Ab90OVre8ok" class="sys-link">Mortal Machines</a>
-        </div>        
       
     </div>
 
@@ -644,7 +647,7 @@ document.addEventListener('keydown', function(event) {
 
     
 
-    <div class="sidebar-right" style="text-align: left; padding-top: 30px; padding-left: 25px; font-family: 'Courier New', Courier, monospace; font-size: 0.9rem; line-height: 1.5; color: var(--text-muted); border-left: 2px solid var(--border-header-bottom); ">
+    <div class="sidebar-right" style="text-align: left; padding-top: 30px; padding-left: 25px; padding-right: 25px; box-sizing: border-box; min-width: 0; font-family: 'Courier New', Courier, monospace; font-size: 0.9rem; line-height: 1.5; color: var(--text-muted); border-left: 2px solid var(--border-header-bottom); ">
 
         <!-- ================ PHILOSOPHY OF MIND BOX (paginated) ================ -->
         <div class="posts-terminal-box posts-terminal-box--side" data-per-page="5">
@@ -752,7 +755,7 @@ document.addEventListener('keydown', function(event) {
      
         
 
-        <hr style="width: 23vw; height: 2px; background-color: var(--border-header-bottom); border: none; margin: 1rem 0; opacity: 0.4;">
+        <hr style="width: 100%; height: 2px; background-color: var(--border-header-bottom); border: none; margin: 1rem 0; opacity: 0.4;">
 
         <div id="gif-wrapper" style="width: 90%; margin: -5px auto 30px auto; position: relative; overflow: hidden; background: black; transform: translateX(-5%);">
     <img 
@@ -774,10 +777,9 @@ document.addEventListener('keydown', function(event) {
                 style=" text-decoration: none; font-family: 'Courier New', monospace; ">
                 {{ post.title }}
             </a>
+            <span class="sep">|</span>
         {% endif %}
         {% endfor %}
-
-    <span class="sep">|</span>
     
     <a href="{{ '/paper_bank/index.html' | prepend: site.baseurl }}" 
     class="sys-link" 
@@ -806,7 +808,7 @@ document.addEventListener('keydown', function(event) {
     Juergen Notes
     </a>
 
-            <hr style="width: 23vw; height: 2px; background-color: var(--border-header-bottom); border: none; margin: 1rem 0; opacity: 0.4;">
+            <hr style="width: 100%; height: 2px; background-color: var(--border-header-bottom); border: none; margin: 1rem 0; opacity: 0.4;">
 
     <h2 style="color: var(--link-color); font-size: 1.2rem; text-transform: uppercase; margin-bottom: 20px; font-weight: 800; border-bottom: 2px solid var(--link-color); display: inline-block;">
                 Abstracts 
@@ -909,6 +911,110 @@ document.addEventListener('keydown', function(event) {
   <a href="https://github.com/rajatmodi62/ai-conf-abstract-generator/blob/main/iclr/pdf/iclr_2018.pdf" class="sys-link" style="text-decoration: none; font-family: 'Courier New', monospace;" target="_blank" rel="noopener noreferrer">'18</a>
 </div>
 
+
+<!-- LAB WEBSITE DOOR SIGN -->
+<div class="lab-door-wrapper">
+  <a class="lab-door-sign" href="https://v4xlab.github.io/" target="_blank" rel="noopener noreferrer" aria-label="Lab website (opens v4xlab.github.io)">
+    <span class="lab-door-hanger" aria-hidden="true"></span>
+    <span class="lab-door-plate">
+      <svg class="lab-door-icon" viewBox="0 0 24 24" width="30" height="30" aria-hidden="true">
+        <path d="M5 21V3h11v18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M3 21h18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        <circle cx="13" cy="12.5" r="1.2" fill="currentColor"/>
+      </svg>
+      <span class="lab-door-text">Lab Website</span>
+    </span>
+  </a>
+</div>
+
+<style>
+.lab-door-wrapper {
+  margin-top: 35px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.lab-door-sign {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  transform-origin: 50% 0;
+  transition: transform 0.2s ease;
+}
+
+/* Nail and the two strings the plate hangs from */
+.lab-door-hanger {
+  position: relative;
+  width: 120px;
+  height: 32px;
+}
+.lab-door-hanger::before,
+.lab-door-hanger::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  width: 2px;
+  height: 42px;
+  background: var(--border-header-bottom);
+  opacity: 0.7;
+  transform-origin: top center;
+}
+.lab-door-hanger::before { left: 50%; transform: rotate(48deg); }
+.lab-door-hanger::after  { left: 50%; transform: rotate(-48deg); }
+
+.lab-door-plate {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 28px;
+  background: var(--bg-header);
+  border: 2px solid var(--border-header-bottom);
+  border-radius: 6px;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.35), inset 0 0 0 3px var(--bg-header), inset 0 0 0 4px var(--quote-border);
+  color: var(--text-main);
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: 800;
+  font-size: 1.15rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* Nail head, drawn above the plate */
+.lab-door-plate::before {
+  content: "";
+  position: absolute;
+  top: -36px;
+  left: 50%;
+  width: 10px;
+  height: 10px;
+  margin-left: -5px;
+  border-radius: 50%;
+  background: var(--link-color);
+  box-shadow: 0 1px 2px rgba(0,0,0,0.5);
+}
+
+.lab-door-icon { color: var(--link-color); flex-shrink: 0; }
+
+.lab-door-sign:hover { animation: labDoorSwing 0.9s ease-in-out; }
+.lab-door-sign:hover .lab-door-plate { border-color: var(--link-color); }
+.lab-door-sign:hover .lab-door-text { color: var(--link-color); }
+.lab-door-sign:focus-visible .lab-door-plate { outline: 2px solid var(--link-color); outline-offset: 3px; }
+
+@keyframes labDoorSwing {
+  0%   { transform: rotate(0deg); }
+  25%  { transform: rotate(4deg); }
+  50%  { transform: rotate(-3deg); }
+  75%  { transform: rotate(1.5deg); }
+  100% { transform: rotate(0deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lab-door-sign:hover { animation: none; }
+}
+</style>
 
 <!-- Join us button hidden.
 <div class="join-us-wrapper" style="margin-top: 25px; display: flex; justify-content: flex-start;">
