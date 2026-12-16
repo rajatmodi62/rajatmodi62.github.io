@@ -54,7 +54,7 @@ Finally, Hinton spent a couple of decades arguing for shape invariance/equivaria
 
 So, we will stick to the same assumptions of `rigid bodies` for now, in spirit of original capsule paper (and Ramon Y Cajal ). For now, indeed, it appears we are alone on this problem, but we will gladly but our eggs in this basket, for we have not yet found a better one. And trust me, we have looked.  You can check it [here](https://rajatmodi62.github.io/paper_bank/index.html). 
 
-We shall now merely attempt to `formally` lay down those problems (for anyone who `may` be interested, apparently for now no-one is, but my phd funding is running out, so i better go to war, even if alone... ). Some of these, are articulated in-verbatim from other papers and some are the ones  derived of our own musings, or discussions among the secret members of the knights templar. 
+We shall now merely attempt to `formally` lay down those problems (for anyone who `may` be interested, apparently for now no-one is, but my phd funding is running out, so i better go to war, even if alone... let other folks to credential flashing in conferences... the glom warriors however operate from the cold canadian shadows lmao). Some of these, are articulated in-verbatim from other papers and some are the ones  derived of our own musings, or discussions among the secret members of the knights templar. 
 
 
 # <span style="font-size: 1.5rem; color: var(--border-header-bottom);"> The Lost Problem of Knights Templar </span>
