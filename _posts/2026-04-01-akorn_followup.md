@@ -512,4 +512,7 @@ Whilst such a procedure, may work, it does pose several limitations. For eg, wha
 At this point i got bored. My roommate (Soumik Ghosh) started screaming about some stupid cleanliness stuff (don't tell him...). So as usual i just said sorry, even though i didnt mean it.I took out my frustration in  Modern GLOM. After all, pen is mightier than sword (and arguing with soumik, dude runs a really tight ship) . Please look at it for more information (by it i mean the paper, not soumik). All credits for the name Modern GLOM goes to Soumik.
 
 love,
+
 rajat
+
+p.s. people have told me i am somewhat irritating. but i think thats a people problem, not my problem.
