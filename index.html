@@ -921,6 +921,7 @@ document.addEventListener('keydown', function(event) {
   <a class="lab-door-sign" href="https://v4xlab.github.io/" target="_blank" rel="noopener noreferrer" aria-label="Lab website (opens v4xlab.github.io)">
     <span class="lab-door-hanger" aria-hidden="true"></span>
     <span class="lab-door-plate">
+      <span class="lab-door-streak" aria-hidden="true"></span>
       <svg class="lab-door-icon" viewBox="0 0 24 24" width="30" height="30" aria-hidden="true">
         <path d="M5 21V3h11v18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
         <path d="M3 21h18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
@@ -953,6 +954,8 @@ document.addEventListener('keydown', function(event) {
   position: relative;
   width: 120px;
   height: 32px;
+  /* Nail head the strings hang from */
+  background: radial-gradient(circle at 50% 4px, var(--link-color) 4.5px, transparent 5.5px);
 }
 .lab-door-hanger::before,
 .lab-door-hanger::after {
@@ -986,21 +989,53 @@ document.addEventListener('keydown', function(event) {
   text-transform: uppercase;
 }
 
-/* Nail head, drawn above the plate */
-.lab-door-plate::before {
-  content: "";
-  position: absolute;
-  top: -36px;
-  left: 50%;
-  width: 10px;
-  height: 10px;
-  margin-left: -5px;
-  border-radius: 50%;
-  background: var(--link-color);
-  box-shadow: 0 1px 2px rgba(0,0,0,0.5);
-}
 
 .lab-door-icon { color: var(--link-color); flex-shrink: 0; }
+.lab-door-icon, .lab-door-text { position: relative; z-index: 1; }
+
+/* Golden streak running around the inside of the plate's border */
+.lab-door-streak {
+  position: absolute;
+  inset: 0;
+  border-radius: 4px;
+  overflow: hidden;
+  z-index: 0;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+.lab-door-streak::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 300%;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%) rotate(0deg);
+  background: conic-gradient(
+    transparent,
+    rgba(255, 215, 0, 0.08),
+    var(--border-header-bottom) 20%,
+    transparent 25%
+  );
+}
+/* On hover the plate grows and the golden streak starts running */
+.lab-door-plate { transition: transform 0.25s ease, border-color 0.25s ease; transform-origin: 50% 0; }
+.lab-door-sign:hover .lab-door-plate,
+.lab-door-sign:focus-visible .lab-door-plate { transform: scale(1.4); }
+.lab-door-sign:hover .lab-door-streak,
+.lab-door-sign:focus-visible .lab-door-streak { opacity: 1; }
+.lab-door-sign:hover .lab-door-streak::before,
+.lab-door-sign:focus-visible .lab-door-streak::before { animation: labDoorStreak 4s linear infinite; }
+.lab-door-streak::after {
+  content: "";
+  position: absolute;
+  inset: 2px;
+  border-radius: 3px;
+  background: var(--bg-header);
+}
+@keyframes labDoorStreak {
+  100% { transform: translate(-50%, -50%) rotate(360deg); }
+}
 .lab-door-text { display: flex; flex-direction: column; align-items: flex-start; line-height: 1.3; }
 .lab-door-sub { font-size: 0.7em; letter-spacing: 1.5px; color: var(--text-muted); }
 
@@ -1019,6 +1054,8 @@ document.addEventListener('keydown', function(event) {
 
 @media (prefers-reduced-motion: reduce) {
   .lab-door-sign:hover { animation: none; }
+  .lab-door-sign:hover .lab-door-streak::before { animation: none; }
+  .lab-door-plate { transition: none; }
 }
 </style>
 
