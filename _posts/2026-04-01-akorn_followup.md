@@ -509,7 +509,7 @@ Whilst such a procedure, may work, it does pose several limitations. For eg, wha
 
 <u> An alternative procedure</u> It may so happen that the part vectors are `different` to begin with. This means to reach the whole , they need to multiply with different bottom-up matrices $W$. However, the static nature of $W_{bottom-u}$ prevents them from placing alternative bets to the whole vector, so that it can `select` among multiple alternative canonical frames. This means that we need a procedure where bottom-up network is itself free to generate different weight matrices depending on the part level vectors, which eventually multiply to form whole vector. However, this violates the previous assumption that the bottom-up network has a static $W_{bottom-up}$. So, how does it then generate different $W's$ for each part? What is the procedure one may exploit to break this apparent symmetry?
 
-At this point i got bored. My roommate (Soumik Ghosh) started screaming (don't tell him...). So as usual i just said sorry, even though i didnt mean it.I took out my frustration in  Modern GLOM. After all, pen is mightier than sword (and arguing with people) . Please look at it for more information. 
+At this point i got bored. My roommate (Soumik Ghosh) started screaming about some stupid cleanliness stuff (don't tell him...). So as usual i just said sorry, even though i didnt mean it.I took out my frustration in  Modern GLOM. After all, pen is mightier than sword (and arguing with people) . Please look at it for more information. 
 
 love,
 rajat
