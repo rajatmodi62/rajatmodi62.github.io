@@ -4,7 +4,7 @@ comments: true
 title:  " On Unresolved problems of Part Whole Hierarchies"
 description: ""
 date:   2026-03-01 07:00:00
-published: false
+published: true
 ---
 
 `O Lord!! Why did you introduce this problem to me? It remains forever out of my grasp, no matter how much i think`
@@ -520,115 +520,7 @@ Whilst such a procedure, may work, it does pose several limitations. For eg, wha
 
 <u> An alternative procedure</u> It may so happen that the part vectors are `different` to begin with. This means to reach the whole , they need to multiply with different bottom-up matrices $W$. However, the static nature of $W_{bottom-u}$ prevents them from placing alternative bets to the whole vector, so that it can `select` among multiple alternative canonical frames. This means that we need a procedure where bottom-up network is itself free to generate different weight matrices depending on the part level vectors, which eventually multiply to form whole vector. However, this violates the previous assumption that the bottom-up network has a static $W_{bottom-up}$. So, how does it then generate different $W's$ for each part? What is the procedure one may exploit to break this apparent symmetry?
 
-<u> A mechanism to break weight symmetry </u>
+At this point i got bored. So please see our paper on Modern GLOM for more information. 
 
-
-
-
-
-This means, that we need a procedure, where the 
-
-<!-- w_l w'_{l} = w_l^{-1}$,  -->
-
-<!-- which is $w'_{l} = w_l^{-1}$. -->
-
-
-<!-- Basically, multiply the matrices of both layers, and they should become the identity matrix. If you multiply this equation by $w_{l}^{-1}$ on both sides,   -->
-
-
-
-
-
-
-
-
-
-
-
-
-<div style="margin-bottom: 20px;">
-    <img 
-        class="img-fluid" 
-        src="{{ site.baseurl }}/assets/img/akorn_followup/inner_outer.svg" 
-        style="width: 70%; height: auto; display: block; margin-left: 6vw; margin-right: 10vw;" 
-        alt="Image 16"
-    >
-</div>
-
-
-This is a <u>piece of underlined text</u> in my writing.
-
-
-It advertises three or four possible `relative angles` that the lip/face could have relative to each other. 
-
-Pictorially, this constraint is represented by:
-
-
-
-
-
-
-# <span style="font-size: 1.5rem; color: var(--border-header-bottom);"> The linearization of the parse-tree  </span>
-
-
-
-
-
-
-
-
-By synchronization we mean, that the 
-
-
- Imagine the pen to be an arrow which is rotating constantly in a spae. 
-
-unstability till infinity 
-
-oscillator visualization 
-
-does not scale to higher dim 
-
-analysis of encoding in phase vs magnitude 
- - destruction of info as we go deeper. 
-
-
-
-
-inversion of part-whole 
-    - fergus work 
-    - my work 
-    - their work 
-    - why i was wrong. 
-
-
-
-phase based multiplexing 
-
-
-thinking that the features form hierarchy
-
-
-how to evaluate it. 
-
-
-
-marr's obsession with coordinate frames, hawkins, eventually hinton 
-
-
-the canonical lock 
-
-
-why it cannot be solved 
-
-
-
-
-nlp connection in parse trees. 
-
-no way to evaluate it 
-
-
-why i should look at unconstituency parsing.. 
-
-
-
+love,
+rajat
