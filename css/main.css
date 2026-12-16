@@ -1031,3 +1031,30 @@ body.no-scroll {
     color: #27c93f;
     border-color: #27c93f;
 }
+/* ----------------------------------------------------------*/
+/* Video terminal boxes (Talks, Biologically Plausible Learning) */
+/* ----------------------------------------------------------*/
+
+/* Let the hover video preview escape the box instead of being clipped */
+.posts-terminal-box--videos {
+    overflow: visible;
+}
+
+.posts-terminal-box--videos .posts li {
+    margin-bottom: 1.2rem;
+    border-left: 3px solid var(--border-header-bottom);
+    padding-left: 15px;
+}
+
+/* Hovered row (and its preview) stays above the rows after it */
+.posts-terminal-box--videos .posts li:hover {
+    z-index: 5;
+}
+
+.posts-terminal-box--videos .video-trigger {
+    color: var(--text-main);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    font-family: 'Courier New', Courier, monospace;
+}
