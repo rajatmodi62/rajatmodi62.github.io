@@ -54,4 +54,6 @@ So here is my takeaway. Power, prestige, money and affiliation matter, but they 
 There is one more thing I try to remember: always remain a student. If you know more than others, teach, because teaching sharpens your own understanding. If you know less, read what others have written so you can understand their perspectives. A rule of thumb I have found useful: read the paper instead of watching the video. A paper lets you absorb the material at your own pace, and people tend to cut corners when making videos. The moment ego enters the picture, learning suffers, and the only defence is to remind yourself of this again and again.
 
 
-There is a fear that plagues the hearts of men: if I teach everything I know, what will be left for me? The answer is that science still holds countless discoveries waiting to be made, and the more you teach, the more you realize how much you don't know. Last but not the least, it is easy to preach and type big words. It is hard to actually live them in silence. I have failed many times, and just try to get back up and keep going. 
+There is a fear that plagues the hearts of men: if I teach everything I know, what will be left for me? 
+
+The answer is that science still holds countless discoveries waiting to be made, and the more you teach, the more you realize how much you don't know. Last but not the least, it is easy to preach and type big words. It is hard to actually live them in silence. I have failed many times, and just try to get back up and keep going. 
